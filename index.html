@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#08091c" />
+  <title>NOVA — Игровая вселенная</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="games.css" />
+</head>
+<body>
+  <div class="ambient a1"></div><div class="ambient a2"></div>
+  <main class="shell">
+    <header>
+      <a class="brand" href="#top" aria-label="NOVA, на главную"><span class="brand-mark">✦</span><span>NOVA<small>GAMEVERSE</small></span></a>
+      <nav><a href="#games">Игры</a><a href="#games">Категории</a><button id="favoritesNav">Избранное <b id="favCount">0</b></button><a href="#about">О проекте</a></nav>
+      <button class="icon-btn" id="soundBtn" aria-label="Звук">♪</button>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> ТВОЁ НОВОЕ ПРИКЛЮЧЕНИЕ</span>
+        <h1>Готов к следующему <em>квесту?</em></h1>
+        <p>Три мира. Три истории. Выбирай игру и начинай приключение прямо сейчас.</p>
+        <a class="primary" href="#games">Смотреть игры <span>→</span></a>
+      </div>
+      <div class="scroll-hint">ЛИСТАЙ <span>↓</span></div>
+    </section>
+
+    <section class="catalog" id="games">
+      <div class="section-title"><div><span class="eyebrow">ИГРОВАЯ КОЛЛЕКЦИЯ</span><h2>Выбери свой мир</h2></div><p>Каждая история — маленькое испытание.<br>Сможешь пройти их все?</p></div>
+      <div class="cards" id="cards"></div>
+    </section>
+
+    <footer id="about"><div class="brand"><span class="brand-mark">✦</span><span>NOVA<small>GAMEVERSE</small></span></div><p>Создано для тех, кто всегда готов к новому квесту.</p><span>© 2026 NOVA</span></footer>
+  </main>
+
+  <dialog id="gameDialog"><div class="game-modal"><button class="close" id="closeGame" aria-label="Закрыть">×</button><div id="gameContent"></div></div></dialog>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
