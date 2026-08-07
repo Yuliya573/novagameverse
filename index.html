@@ -11,13 +11,16 @@
   <link rel="stylesheet" href="styles.css" />
   <link rel="stylesheet" href="games.css" />
   <link rel="stylesheet" href="storefront.css" />
+  <link rel="stylesheet" href="progression.css" />
+  <link rel="stylesheet" href="premium-game.css" />
 </head>
 <body>
   <div class="ambient a1"></div><div class="ambient a2"></div>
   <main class="shell">
     <header>
       <a class="brand" href="#top" aria-label="NOVA, на главную"><span class="brand-mark">✦</span><span>NOVA<small>GAMEVERSE</small></span></a>
-      <nav><a href="#games">Игры</a><a href="#games">Категории</a><button id="favoritesNav">Избранное <b id="favCount">0</b></button><a href="#about">О проекте</a></nav>
+      <nav><a href="#games">Игры</a><button id="categoriesNav">Категории</button><button id="rewardsNav">Награды <b id="achievementCount">0</b></button><button id="aboutNav">О проекте</button></nav>
+      <div class="player-mini" id="playerMini" title="Открыть награды"><span>✦</span><div><b>Уровень <i id="levelMini">1</i></b><small><i id="xpMini"></i></small></div></div>
       <button class="icon-btn" id="soundBtn" aria-label="Звук">♪</button>
     </header>
 
@@ -34,13 +37,23 @@
 
     <section class="catalog" id="games">
       <div class="section-title"><div><span class="eyebrow">ИГРОВАЯ КОЛЛЕКЦИЯ</span><h2>Выбери свой мир</h2></div><p>Каждая история — маленькое испытание.<br>Сможешь пройти их все?</p></div>
+      <div class="category-bar" id="categoryBar"><button class="active" data-filter="all">Все миры</button><button data-filter="speed">⚡ Ловкость</button><button data-filter="memory">◈ Память</button><button data-filter="words">✦ Слова</button><button data-filter="favorite">♥ Избранное</button></div>
       <div class="cards" id="cards"></div>
     </section>
 
-    <footer id="about"><div class="brand"><span class="brand-mark">✦</span><span>NOVA<small>GAMEVERSE</small></span></div><p>Создано для тех, кто всегда готов к новому квесту.</p><span>© 2026 NOVA</span></footer>
+    <section class="about-world" id="about">
+      <div class="about-orbit"><span>✦</span><i></i><i></i><i></i></div>
+      <div><span class="eyebrow">ВСЕЛЕННАЯ NOVA</span><h2>Учись играя.<br><em>Собирай свою галактику.</em></h2><p>NOVA превращает английские слова в приключение. Каждая победа зажигает новую звезду, открывает ачивки и приближает тебя к следующему уровню.</p><button class="primary about-rewards" id="aboutRewards">Посмотреть награды <span>→</span></button></div>
+      <div class="about-stats"><div><b>3</b><span>игровых мира</span></div><div><b>12+</b><span>новых слов</span></div><div><b>8</b><span>секретных ачивок</span></div></div>
+    </section>
+
+    <footer><div class="brand"><span class="brand-mark">✦</span><span>NOVA<small>GAMEVERSE</small></span></div><p>Создано для тех, кто всегда готов к новому квесту.</p><span>© 2026 NOVA</span></footer>
   </main>
 
   <dialog id="gameDialog"><div class="game-modal"><button class="close" id="closeGame" aria-label="Закрыть">×</button><div id="gameContent"></div></div></dialog>
+  <dialog id="rewardsDialog"><div class="rewards-modal"><button class="close" id="closeRewards" aria-label="Закрыть">×</button><div id="rewardsContent"></div></div></dialog>
+  <div class="achievement-pop" id="achievementPop"></div>
+  <div class="reward-float" id="rewardFloat"></div>
   <div class="toast" id="toast"></div>
   <script src="app.js"></script>
 </body>
